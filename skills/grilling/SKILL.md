@@ -2,12 +2,16 @@
 name: grilling
 description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
 ---
-Interview me relentlessly about every aspect of this until we reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
+Interview me relentlessly about every aspect of this until we reach a shared understanding. Map this as a **tree**: every decision branches into the decisions that hang off it.
 
 Walk the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet.
-Ask the whole frontier in one round:  number each question and give your recommended answer. Then wait for the user's answers before the next round.
+Ask the whole frontier in one round, then wait for the user's answers before the next round.
 
-Each question names the options the user has not raised, doing nothing included.
+Format a round as follow:
+- Group questions into categories with a letter name (A, B, C, ...)
+- Each question gets a number index inside the category (A1, A2, B1, B2, B3, C1, ...)
+- Following questions either fit in an existing category and continue the index, or gets a new category with a new index
+- For each question, provide several options to pick from with reasoning, and a recommendation.
 
 A recommendation is shaped by what it settles:
 
@@ -15,7 +19,7 @@ A recommendation is shaped by what it settles:
 - A pick from a set: list every candidate you found and mark the recommended subset, so the user cuts.
 - Content only the user holds (a bug list, a rework still to design): recommend a `TODO.md` line that names it, and leave the drafting to the user.
 
-Format a round as follow: several categories with a letter index, containing one or several small questions indexed.
+Format a round as follow:
 
 ```
 ❓ **[A] <category name>**
@@ -39,9 +43,18 @@ B1: <question body, might be multiple paragraphs, including multiple choices>
 
 B2: <question body, might be multiple paragraphs, including multiple choices>
 ➡️ <your recommended answer>
+```
 
-B3: <question body, might be multiple paragraphs, including multiple choices>
-➡️ <your recommended answer>
+The user answers as follow:
+```
+<!-- User pick an answer from the provided options -->
+A1: (a)
+
+<!-- User gives its own answer -->
+A2: <custom answer>
+
+<!-- User agree with the recommendation -->
+B1: ok
 ```
 
 Each round, the user answers reshape the tree: settled decisions push the frontier outward and unblock questions that depended on them.

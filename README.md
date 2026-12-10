@@ -6,6 +6,7 @@ How I work with an agent on a project, as a Claude Code plugin.
   (`hooks/hooks.json`).
 - `skills/grilling`: stress-test a plan in rounds of questions.
 - `skills/writing-for-agents`: how to write anything an agent reads (vendored, see `UPSTREAM`).
+- `skills/storyboard`: build a slide deck with the user, from the story to the last slide.
 - `agents/devil.md`: an adversarial reviewer for a Brief or a diff.
 
 ## Install in a project

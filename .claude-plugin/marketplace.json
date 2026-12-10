@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "cobblestone",
-      "description": "Records, the brief-do-check-land loop, grilling and an adversarial reviewer.",
+      "description": "Records, the brief-do-check-land loop, grilling, an adversarial reviewer and a deck workflow.",
       "source": "./"
     }
   ]
