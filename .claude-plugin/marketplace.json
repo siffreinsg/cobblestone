@@ -1,0 +1,12 @@
+{
+  "name": "cobblestone",
+  "description": "How I work with an agent on a project.",
+  "owner": { "name": "Siffrein SIGY" },
+  "plugins": [
+    {
+      "name": "cobblestone",
+      "description": "Records, the brief-do-check-land loop, grilling and an adversarial reviewer.",
+      "source": "./"
+    }
+  ]
+}
