@@ -23,7 +23,7 @@ These steps are for the user's own repos. In any other repo, commit, push and op
 ## With the code
 
 - Logic ships with a test that fails without it. See it fail: undo the source change, run the test, put the change back.
-- A change that makes the README wrong fixes the README in the same pull request.
+- A change that makes the docs wrong fixes the docs in the same pull request.
 - Code comments are short and in plain English.
 
 ## Pull request description
