@@ -25,6 +25,9 @@ session resumes from the file alone.
    - length, in minutes or slides;
    - medium: HTML by default for a live deck, PPT when the client edits or reuses the deck;
    - brand.
+
+   When the project keeps task files, these answers go in the task's Brief and are approved there; the Brief section of `story.md` links to it, and the task's State links to `story.md`.
+
    Done when the Brief section is filled and approved.
 
 3. **Narrative**, built with the user in rounds of questions, each with your recommendation.

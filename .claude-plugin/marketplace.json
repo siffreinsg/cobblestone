@@ -1,12 +1,24 @@
 {
   "name": "cobblestone",
-  "description": "How I work with an agent on a project.",
-  "owner": { "name": "Siffrein SIGY" },
+  "description": "How I work with an agent.",
+  "owner": {
+    "name": "Siffrein SIGY"
+  },
   "plugins": [
     {
       "name": "cobblestone",
-      "description": "Records, the brief-do-check-land loop, grilling, an adversarial reviewer and a deck workflow.",
-      "source": "./"
+      "description": "How I work with an agent on any project",
+      "source": "./plugins/cobblestone"
+    },
+    {
+      "name": "coding",
+      "description": "How my code is written.",
+      "source": "./plugins/coding"
+    },
+    {
+      "name": "decks",
+      "description": "How I build slide decks.",
+      "source": "./plugins/decks"
     }
   ]
 }
