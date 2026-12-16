@@ -7,17 +7,17 @@
   "plugins": [
     {
       "name": "cobblestone",
-      "description": "How I work with an agent on a project: records, tasks with an approved Brief, grilling and an adversarial reviewer.",
+      "description": "How I work with an agent on any project",
       "source": "./plugins/cobblestone"
     },
     {
       "name": "coding",
-      "description": "How my code is written and lands: git and Python.",
+      "description": "How my code is written.",
       "source": "./plugins/coding"
     },
     {
       "name": "decks",
-      "description": "How I build slide decks: the storyboard workflow.",
+      "description": "How I build slide decks.",
       "source": "./plugins/decks"
     }
   ]
