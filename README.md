@@ -4,28 +4,22 @@ How I work with an agent, as a marketplace of Claude Code plugins.
 
 | Plugin | Holds |
 |---|---|
-| `cobblestone` | `core.md`, the rules printed into every session by a SessionStart hook; the skills `task`, `grilling`, `project` and `writing-for-agents` (vendored, see its `UPSTREAM`); the agent `devil`, an adversarial reviewer |
+| `cobblestone` | `core.md`, the rules a SessionStart hook prints when the session starts in a folder with a `PROJECT.md`; the skills `task`, `grilling`, `project` and `writing-for-agents` (vendored, see its `UPSTREAM`); the agent `devil`, an adversarial reviewer |
 | `coding` | the skills `git` and `python` |
 | `decks` | the skill `storyboard`, from a deck's story to its last slide |
 
 ## Install
 
-Register the marketplace once:
-
 ```
 claude plugin marketplace add ~/projects/AI-PLUGINS/cobblestone
+claude plugin install cobblestone@cobblestone --scope user
+claude plugin install coding@cobblestone --scope user
+claude plugin install decks@cobblestone --scope user
 ```
 
-Then set up each project with `/cobblestone:project <folder>`, typed in a session that already has the `cobblestone` plugin. It creates the project's files or moves an old project, and proposes plugins from the marketplaces registered from a local folder. A plugin's description in `marketplace.json` has to say which projects need it.
+Enabling a plugin in `settings.json` without this install does not load it.
 
-For the first project, or by hand, from the project's folder:
-
-```
-claude plugin install cobblestone@cobblestone --scope project
-claude plugin install coding@cobblestone --scope project
-```
-
-`decks` only adds a skill, so it can be on everywhere: `claude plugin install decks@cobblestone --scope user`. Enabling a plugin in `settings.json` without this install does not load it.
+Then, in a project's folder, `/cobblestone:project` writes the project's files, or moves an old project. Anywhere else a session gets the skills without the rules.
 
 ## Editing
 

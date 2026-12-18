@@ -1,18 +1,14 @@
 # From the handbook
 
-The old system, replaced by cobblestone. Its projects have `layers:`, `profile:` and `locations:` in the frontmatter of `AGENTS.md`. This file and the lines of `SKILL.md` that point to it go away with the handbook.
-
-## Settings
-
-The handbook plugin is on everywhere at user scope and would load next to cobblestone. The project's settings turn it off: `"enabledPlugins": { "handbook@handbook": false }`.
+The old system, replaced by cobblestone. Its projects have `layers:`, `profile:` and `locations:` in the frontmatter of `AGENTS.md`. This file and the line of `SKILL.md` that points to it go away once the last one has moved.
 
 ## Where each thing goes
 
 | Before | After |
 |---|---|
-| `locations:` | the repo bullets in `AGENTS.md`, and `additionalDirectories` |
+| `locations:` | the repo bullets in `AGENTS.md` |
 | `shared: true` on a location | a bullet: other people work in this repo, so no task path, project link or private note goes into it |
-| `layers:`, `profile:` | nothing: plugins replace them. A layer no plugin covers is named in the plan |
+| `layers:`, `profile:` | nothing: plugins replace them. A layer none of this session's skills covers is named in the plan |
 | `## Scope rules` | plain bullets in `AGENTS.md`, without the ones the core or a plugin already says |
 | `FUTURE.md` | `BACKLOG.md`, every idea as it is. `TODO.md` gets one line: give each backlog idea what would make it worth doing, or drop it (user) |
 | `ARCHI.md`, `domains/` | `KNOWLEDGE.md`, `knowledge/` |
