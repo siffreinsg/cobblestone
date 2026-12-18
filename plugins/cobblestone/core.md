@@ -6,7 +6,9 @@ This session works in a project: the folder it started in. The folder holds inte
 
 - `PROJECT.md`: purpose, constraints, non-goals. Read it before the first action.
 - `TODO.md`: open work, one `- [ ] <imperative>` per line. `BACKLOG.md`: ideas set aside, each with what would make it worth doing.
-- `LOG.md`: dated sections, newest last. `decision:` a choice and its reason; `finding:` a fact learned; `review: accepted|changed|rejected <ref>` once the user reviewed.
+- `LOG.md`: dated sections, newest last. `decision:` a choice and its reason; `review: accepted|changed|rejected <ref>` once the user reviewed.
+- `KNOWLEDGE.md`: what is true now: how things work, traps and their causes, limits, dependencies. When it exists, read it before the first action. As soon as you learn a lasting fact, write it there; when one is wrong, replace it. A fact the code cannot show carries its source and date. What any reader of the repo needs goes in the repo's docs instead. Its topic files are in `knowledge/`; load the `task` skill before splitting one out.
+- `guides/`: procedures; `AGENTS.md` says when to read each.
 - `tasks/`: one file per piece of work, the only thing a fresh session needs to resume it.
 - `grilling/YYYY-MM-DD-slug.md`: one table per grill (ID, Question, Recommendation, Answer, Override), written as each answer comes in.
 
