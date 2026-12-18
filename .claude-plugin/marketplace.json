@@ -12,7 +12,7 @@
     },
     {
       "name": "coding",
-      "description": "How my code is written.",
+      "description": "How my code is written and lands in git. For every project whose work is in a code repo.",
       "source": "./plugins/coding"
     },
     {
