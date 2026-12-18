@@ -21,5 +21,7 @@ Waiting on you: <a question for the user, or nothing>
 ## Evidence
 <per result: what was run or looked at, and its real output>
 
+Knowledge: <each fact added, changed or removed, with the old text; or "nothing new">
+
 ## Notes
 - <ideas, dead ends, devil findings rejected and why>
